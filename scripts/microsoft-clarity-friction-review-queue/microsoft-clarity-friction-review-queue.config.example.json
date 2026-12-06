@@ -1,0 +1,8 @@
+{
+  "input": "fixtures/clarity_url_export.json",
+  "output": "clarity-friction-queue.csv",
+  "min_sessions": 20,
+  "min_score": 2.0,
+  "max_rows": 100,
+  "permissions": "Reads one saved JSON file and writes one local CSV. No network or account mutation."
+}

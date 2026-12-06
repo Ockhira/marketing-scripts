@@ -1,0 +1,59 @@
+date,session_source_medium,session_default_channel_group,sessions,key_events
+2026-08-09,google / organic,Organic Search,620,38
+2026-08-09,google / cpc,Paid Search,240,18
+2026-08-09,newsletter / email,Email,90,9
+2026-08-09,(not set),Unassigned,12,0
+2026-08-10,google / organic,Organic Search,615,37
+2026-08-10,google / cpc,Paid Search,250,19
+2026-08-10,newsletter / email,Email,92,8
+2026-08-10,(not set),Unassigned,10,0
+2026-08-11,google / organic,Organic Search,628,40
+2026-08-11,google / cpc,Paid Search,255,20
+2026-08-11,newsletter / email,Email,88,7
+2026-08-11,(not set),Unassigned,11,0
+2026-08-12,google / organic,Organic Search,605,35
+2026-08-12,google / cpc,Paid Search,248,18
+2026-08-12,newsletter / email,Email,94,8
+2026-08-12,(not set),Unassigned,9,0
+2026-08-13,google / organic,Organic Search,612,36
+2026-08-13,google / cpc,Paid Search,252,17
+2026-08-13,newsletter / email,Email,96,8
+2026-08-13,(not set),Unassigned,13,0
+2026-08-14,google / organic,Organic Search,619,39
+2026-08-14,google / cpc,Paid Search,247,18
+2026-08-14,newsletter / email,Email,91,8
+2026-08-14,(not set),Unassigned,8,0
+2026-08-15,google / organic,Organic Search,621,39
+2026-08-15,google / cpc,Paid Search,251,17
+2026-08-15,newsletter / email,Email,95,8
+2026-08-15,(not set),Unassigned,12,0
+2026-08-16,google / organic,Organic Search,610,36
+2026-08-16,google / cpc,Paid Search,258,18
+2026-08-16,newsletter / email,Email,93,8
+2026-08-16,(not set),Unassigned,11,0
+2026-08-17,google / organic,Organic Search,624,38
+2026-08-17,google / cpc,Paid Search,246,18
+2026-08-17,newsletter / email,Email,89,7
+2026-08-17,(not set),Unassigned,10,0
+2026-08-18,google / organic,Organic Search,618,37
+2026-08-18,google / cpc,Paid Search,249,17
+2026-08-18,newsletter / email,Email,90,8
+2026-08-18,(not set),Unassigned,11,0
+2026-08-19,google / organic,Organic Search,622,39
+2026-08-19,google / cpc,Paid Search,253,18
+2026-08-19,newsletter / email,Email,87,8
+2026-08-19,(not set),Unassigned,12,0
+2026-08-20,google / organic,Organic Search,617,38
+2026-08-20,google / cpc,Paid Search,254,18
+2026-08-20,newsletter / email,Email,92,8
+2026-08-20,(not set),Unassigned,11,0
+2026-08-21,google / organic,Organic Search,626,40
+2026-08-21,google / cpc,Paid Search,248,17
+2026-08-21,newsletter / email,Email,90,7
+2026-08-21,(not set),Unassigned,12,0
+2026-08-22,google / organic,Organic Search,590,34
+2026-08-22,google / cpc,Paid Search,231,15
+2026-08-22,newsletter / email,Email,74,5
+2026-08-22,(not set),Unassigned,86,0
+2026-08-22,influencer / paidsocial,Unassigned,79,4
+2026-08-22,partner / referral,Referral,41,3

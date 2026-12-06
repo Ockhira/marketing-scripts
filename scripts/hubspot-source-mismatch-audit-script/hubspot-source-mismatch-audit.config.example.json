@@ -1,0 +1,17 @@
+{
+  "minimum_priority_score": 70,
+  "max_results": 200,
+  "ignore_sources": [],
+  "ignore_record_sources": [],
+  "ignore_emails": [
+    "qa@example.com"
+  ],
+  "weak_entry_urls": [
+    "",
+    "/",
+    "(not set)",
+    "direct",
+    "unknown",
+    "n/a"
+  ]
+}

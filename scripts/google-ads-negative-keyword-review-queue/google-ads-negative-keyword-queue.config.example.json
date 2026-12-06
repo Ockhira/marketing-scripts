@@ -1,0 +1,26 @@
+{
+  "lookback_days": 30,
+  "max_recommendations": 50,
+  "default_scope": "campaign",
+  "thresholds": {
+    "min_cost_no_conversion": 25.0,
+    "min_clicks_no_conversion": 7,
+    "min_impressions_low_ctr": 80,
+    "low_ctr_threshold": 0.03
+  },
+  "blocked_tokens": [
+    "job",
+    "jobs",
+    "free",
+    "diy",
+    "how to",
+    "salary",
+    "apprenticeship"
+  ],
+  "competitor_tokens": [
+    "mr rooter"
+  ],
+  "exact_negative_terms": [
+    "mr rooter phone number"
+  ]
+}

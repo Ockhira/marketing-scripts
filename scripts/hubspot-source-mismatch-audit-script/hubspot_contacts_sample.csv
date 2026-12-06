@@ -1,0 +1,6 @@
+Contact ID,Email,Create Date,Original Traffic Source,Original Traffic Source Drill-Down 1,Original Traffic Source Drill-Down 2,Latest Traffic Source,Latest Traffic Source Drill-Down 1,Latest Traffic Source Drill-Down 2,Record Source,Record Source Detail 1,Record Source Detail 2
+1001,trial@example.com,2026-08-20,Direct traffic,,,Direct traffic,,,Forms,Trial registration form,
+1002,search@example.com,2026-08-21,Paid search,,running shoes,Paid search,,running shoes,Forms,Demo form,
+1003,social@example.com,2026-08-22,Paid social,Facebook,,Paid social,Facebook,,Forms,Newsletter form,
+1004,ai@example.com,2026-08-23,AI Referrals,,,AI Referrals,,,Forms,Contact form,
+1005,organic@example.com,2026-08-24,Organic search,running shoes,google.com,Organic search,running shoes,google.com,Forms,Organic landing form,

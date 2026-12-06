@@ -1,0 +1,15 @@
+{
+  "shortDays": 30,
+  "longDays": 90,
+  "endOffsetDays": 1,
+  "channelTypes": ["SHOPPING", "PERFORMANCE_MAX"],
+  "minImpressionsNoClick": 200,
+  "minMatchedSharePct": 50,
+  "checkTargeting": true,
+  "minGroupProducts": 5,
+  "maxGroupsToShow": 10,
+  "labelPrefix": "zt_",
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

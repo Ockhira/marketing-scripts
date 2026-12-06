@@ -1,0 +1,15 @@
+{
+  "brandTerms": ["examplebrand", "example brand"],
+  "brandCampaignNameContains": ["brand"],
+  "windowDays": 28,
+  "endOffsetDays": 1,
+  "fuzzyMatching": true,
+  "minFuzzyLength": 6,
+  "minCampaignCost": 100,
+  "minBrandCostSharePct": 5,
+  "minBrandClicks": 20,
+  "maxRowsToLog": 100,
+  "maxTermsPerCampaign": 5,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

@@ -1,0 +1,9 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 1,
+  "minAdImpressions": 1000,
+  "minLabelCoveragePct": 20,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

@@ -1,0 +1,17 @@
+{
+  "lookbackDays": 60,
+  "endOffsetDays": 3,
+  "channelTypes": ["SHOPPING", "PERFORMANCE_MAX"],
+  "targetRoas": 0,
+  "minClicks": 30,
+  "heroMinConversions": 3,
+  "sidekickRoasFactor": 0.5,
+  "villainMinCostFactor": 1.0,
+  "hysteresisPct": 10,
+  "minAccountConversions": 20,
+  "labelSlot": 0,
+  "labelValues": { "hero": "hero", "sidekick": "sidekick", "villain": "villain", "unproven": "unproven" },
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

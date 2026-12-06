@@ -1,0 +1,18 @@
+Record ID,Email,Marketing contact status,Marketing contact until next update,Unsubscribed from all email,Email hard bounce reason,In ad audience,Lifecycle Stage,Marketing contact status source type
+SAMPLE-201,reachable.one@example.com,Marketing contact,,No,,No,Lead,Form submission
+SAMPLE-202,bounced.two@example.com,Marketing contact,,No,Mailbox does not exist,No,Lead,Import
+SAMPLE-203,unsub.three@example.com,Marketing contact,,Yes,,No,Subscriber,Form submission
+SAMPLE-204,unsub.four@example.com,Marketing contact,,Yes,,Yes,Customer,Workflow
+SAMPLE-205,,Marketing contact,,No,,No,Lead,Integration
+SAMPLE-206,not-an-address,Marketing contact,,No,,No,Lead,Import
+SAMPLE-207,leaving.seven@example.com,Marketing contact,Non-marketing contact,Yes,,No,Lead,Workflow
+SAMPLE-208,both.eight@example.org,Marketing contact,,Yes,Spam block,No,Other,Import
+SAMPLE-209,nonmkt.nine@example.com,Non-marketing contact,,Yes,,No,Lead,Workflow
+SAMPLE-210,joining.ten@example.com,Non-marketing contact,Marketing contact,No,,No,Marketing Qualified Lead,Workflow
+SAMPLE-211,reachable.eleven@example.org,Marketing contact,,No,,No,Customer,Form submission
+SAMPLE-212,,Marketing contact,,No,,Yes,Lead,Ads
+SAMPLE-213,odd.thirteen@example.com,Maybe,,No,,No,Lead,Import
+SAMPLE-214,flag.fourteen@example.com,Marketing contact,,No,Unknown user,unknown,Lead,Import
+SAMPLE-202,bounced.two@example.com,Marketing contact,,No,Mailbox does not exist,No,Lead,Import
+SAMPLE-215,reachable.fifteen@example.com,Marketing contact,,No,,No,Opportunity,Form submission
+SAMPLE-216,bounced.sixteen@example.com,Marketing contact,,No,Invalid recipient,No,Lead,Import

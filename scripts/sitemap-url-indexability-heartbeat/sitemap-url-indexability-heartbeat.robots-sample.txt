@@ -1,0 +1,8 @@
+# Synthetic robots.txt for the fixture run
+User-agent: *
+Disallow: /private/
+Allow: /private/public-page
+Disallow: /*.php$
+
+User-agent: otherbot
+Disallow: /

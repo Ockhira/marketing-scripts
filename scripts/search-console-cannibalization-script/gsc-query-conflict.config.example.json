@@ -1,0 +1,21 @@
+{
+  "min_query_impressions": 40,
+  "min_page_impressions": 15,
+  "min_pages_per_query": 2,
+  "max_position_gap": 8.0,
+  "secondary_impression_share_min": 0.18,
+  "secondary_click_share_min": 0.1,
+  "min_conflict_score": 55,
+  "brand_terms": [
+    "your brand"
+  ],
+  "ignore_query_regexes": [
+    "^login$",
+    "^support$"
+  ],
+  "ignore_page_regexes": [
+    "/tag/",
+    "/author/"
+  ],
+  "max_results": 50
+}

@@ -1,0 +1,7 @@
+{
+  "url_column_aliases": ["URL", "Page", "Example URL", "Address"],
+  "reason_column_aliases": ["Reason", "Issue", "Status", "Why pages aren't indexed"],
+  "max_rows_per_snapshot": 5000,
+  "high_priority_score": 80,
+  "medium_priority_score": 55
+}

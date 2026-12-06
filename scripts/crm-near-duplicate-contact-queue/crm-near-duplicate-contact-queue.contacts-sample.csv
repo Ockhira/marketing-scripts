@@ -1,0 +1,25 @@
+Record ID,First Name,Last Name,Email,Create Date,Last Activity Date,Contact owner,Lifecycle Stage
+1001,Asha,Verma,asha.verma@example.com,2025-03-02,2026-10-15,Owner A,Lead
+1002,Asha,Verma,Asha.Verma@Example.com,2026-09-20,2026-10-18,Owner B,Marketing Qualified Lead
+1003,Ben,Okafor,ben.okafor@example.org,2024-11-11,2026-02-01,Owner A,Customer
+1004,Ben,Okafor,ben.okafor+webinar@example.org,2026-05-03,2026-05-04,Owner A,Customer
+1005,Chloe,Tan,sample.chloe.tan@gmail.com,2023-06-30,2026-10-20,Owner C,Customer
+1006,Chloe,Tan,samplechloetan@gmail.com,2026-10-01,2026-10-21,Owner C,Lead
+1007,Chloe,Tan,sample.chloe.tan@googlemail.com,2026-10-10,,Owner C,Lead
+1008,Dev,Rao,dev.rao@example.com,2025-01-10,2025-02-01,,Subscriber
+1009,Dev,Rao,dev.rao@example.com ,2025-06-10,2025-06-11,,Subscriber
+1010,Elena,Petrov,elena.petrov@example.org,2026-01-05,2026-10-01,Owner B,Opportunity
+1011,Elena,Petrov,elena.petrov+sales@example.org,2026-03-05,2026-10-02,Owner B,Opportunity
+1012,Farid,Khan,farid.khan@example.com,2025-08-14,2026-10-19,Owner A,Lead
+1013,Gita,Menon,gita.menon@example.com,2025-09-09,2026-10-12,Owner A,Lead
+1014,Hugo,Silva,sample.hugo.silva@gmail.com,2025-04-04,2026-04-04,Owner D,Lead
+1015,Hugo,Silva,sample.hugo.silva+news@gmail.com,2025-04-05,2026-04-05,Owner D,Lead
+1016,Isha,Nair,,2026-02-02,2026-02-03,Owner A,Lead
+1017,Jon,Berg,not-an-address,2026-02-02,2026-02-03,Owner A,Lead
+1018,Kiran,Das,kiran.das@example.com,2025-12-01,2026-10-10,Owner A,Lead
+1019,Lena,Fox,lena.fox@example.com,2025-12-01,2026-10-10,Owner A,Lead
+1020,Marco,Rossi,marco.rossi@example.org,2025-10-01,2026-10-10,Owner A,Lead
+1021,Nina,Rao,nina.rao@example.org,2024-02-02,2025-01-01,Owner A,Lead
+1022,Nina,Rao,NINA.RAO@example.org,2025-02-02,2025-03-01,Owner A,Customer
+1023,Omar,Lee,omar.lee@example.com,2025-05-05,2025-05-06,Owner B,Lead
+1024,Omar,Lee,omar.lee@example.com,2025-05-06,2025-05-07,Owner B,Lead

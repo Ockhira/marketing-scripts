@@ -1,0 +1,10 @@
+Email name,Send date,Email type,Sent,Hard bounced,Soft bounced,Spam reports,Unsubscribed
+Newsletter D,2026-09-23,Newsletter,5100,102,41,1,11
+Newsletter E,2026-09-30,Newsletter,5000,21,40,6,60
+Promo C,2026-09-25,Promo,3100,13,25,1,12
+Newsletter F,2026-10-07,Newsletter,5000,150,40,1,12
+Newsletter G,2026-10-05,Newsletter,90,10,0,0,0
+Newsletter H,2026-10-01,Newsletter,4900,25,45,1,12
+Promo D,2026-09-28,Promo,3000,14,24,,40
+Webinar invite,2026-09-27,Webinar,5000,90,38,1,12
+Promo E,2026-09-29,Promo,600,4,5,0,4

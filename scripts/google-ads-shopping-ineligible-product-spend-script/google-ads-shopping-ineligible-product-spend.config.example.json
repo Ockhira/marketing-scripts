@@ -1,0 +1,10 @@
+{
+  "windowDays": 28,
+  "recentDays": 3,
+  "endOffsetDays": 0,
+  "minCost": 10,
+  "minMatchedSharePct": 50,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

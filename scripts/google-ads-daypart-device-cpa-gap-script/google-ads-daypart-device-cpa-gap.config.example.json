@@ -1,0 +1,14 @@
+{
+  "windowDays": 28,
+  "endOffsetDays": 1,
+  "hourBlockSize": 4,
+  "minCampaignConversions": 30,
+  "minSliceClicks": 100,
+  "minSliceCostSharePct": 5,
+  "weakCpaMultiple": 1.5,
+  "strongCpaMultiple": 0.67,
+  "minStrongConversions": 10,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

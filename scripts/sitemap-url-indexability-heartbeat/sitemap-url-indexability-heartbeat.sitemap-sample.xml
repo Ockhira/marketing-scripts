@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
+  <url><loc>https://www.example.com/</loc><lastmod>2026-11-01</lastmod></url>
+  <url><loc>https://www.example.com/blog/post-a</loc><lastmod>2026-10-12</lastmod></url>
+  <url><loc>https://www.example.com/old-page</loc><lastmod>2026-03-02</lastmod></url>
+  <url><loc>https://www.example.com/deleted</loc><lastmod>2025-12-20</lastmod></url>
+  <url><loc>https://www.example.com/private/report</loc></url>
+  <url><loc>https://www.example.com/private/public-page</loc></url>
+  <url><loc>https://www.example.com/tag/seo</loc></url>
+  <url><loc><![CDATA[https://www.example.com/product?id=3&colour=red]]></loc></url>
+  <url><loc>https://www.example.com/api-down</loc></url>
+  <url><loc>https://www.example.com/guides/page-x</loc></url>
+  <url><loc>https://WWW.EXAMPLE.COM/</loc></url>
+  <url><loc>https://www.example.com/future</loc><lastmod>2027-01-01T00:00:00+00:00</lastmod></url>
+  <url><loc>https://cdn.example.net/file</loc></url>
+  <url><loc>https://www.example.com/timeout</loc></url>
+  <url><loc>https://www.example.com/googlebot-scoped</loc></url>
+  <url><loc>https://www.example.com/otherbot-scoped</loc></url>
+  <url><loc>https://www.example.com/search-results.php</loc></url>
+  <url><loc>https://www.example.com/search-results.php?q=1</loc></url>
+</urlset>

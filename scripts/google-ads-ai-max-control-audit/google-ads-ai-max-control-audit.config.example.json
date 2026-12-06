@@ -1,0 +1,58 @@
+{
+  "campaign_name_aliases": [
+    "Campaign",
+    "Campaign name",
+    "campaign_name"
+  ],
+  "ai_max_enabled_aliases": [
+    "AI Max enabled",
+    "AI Max"
+  ],
+  "final_url_expansion_aliases": [
+    "Final URL expansion enabled",
+    "Final URL expansion"
+  ],
+  "text_customization_aliases": [
+    "Text customization enabled",
+    "Text customization"
+  ],
+  "url_inclusions_aliases": [
+    "URL inclusions present",
+    "URL inclusions"
+  ],
+  "url_exclusions_aliases": [
+    "URL exclusions present",
+    "URL exclusions"
+  ],
+  "tracking_template_aliases": [
+    "Tracking template"
+  ],
+  "automatically_created_assets_aliases": [
+    "Automatically created assets enabled",
+    "Automatically created assets"
+  ],
+  "campaign_level_broad_match_aliases": [
+    "Campaign-level broad match enabled",
+    "Campaign-level broad match"
+  ],
+  "dynamic_search_ads_aliases": [
+    "Dynamic Search Ads enabled",
+    "Dynamic Search Ads"
+  ],
+  "rsa_campaign_aliases": [
+    "Campaign",
+    "Campaign name"
+  ],
+  "rsa_asset_text_aliases": [
+    "Asset text",
+    "Headline",
+    "Description"
+  ],
+  "rsa_pin_aliases": [
+    "Asset pinning",
+    "Pinning",
+    "Position"
+  ],
+  "high_priority_score": 80,
+  "medium_priority_score": 60
+}

@@ -1,0 +1,6 @@
+{
+  "base_url": "https://example.com",
+  "expected_x_default": true,
+  "warn_identical_metadata": true,
+  "exclude_dirs": []
+}

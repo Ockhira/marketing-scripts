@@ -1,0 +1,12 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 3,
+  "minConversions": 30,
+  "slackPct": 20,
+  "missPct": 10,
+  "driftPct": 10,
+  "minSearchBudgetLostIsPct": 10,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

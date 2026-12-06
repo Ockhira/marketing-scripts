@@ -1,0 +1,15 @@
+{
+  "apiVersion": "v23",
+  "currentWindowDays": 7,
+  "baselineWindowDays": 28,
+  "endOffsetDays": 1,
+  "shareShiftThresholdPts": 10,
+  "resultsGapThresholdPts": 10,
+  "minCampaignSpendCurrent": 100,
+  "minCampaignSpendBaseline": 200,
+  "maxUnsplitShare": 0.5,
+  "unsplitNetworkTypes": ["MIXED", "UNKNOWN", "UNSPECIFIED"],
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

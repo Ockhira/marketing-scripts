@@ -1,0 +1,10 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 1,
+  "minActionConversions": 5,
+  "overlapTolerancePct": 20,
+  "minOverlapConversions": 10,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

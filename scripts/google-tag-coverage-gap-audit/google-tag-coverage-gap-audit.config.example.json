@@ -1,0 +1,12 @@
+{
+  "base_url": "https://example.com",
+  "ignored_included_statuses": [
+    "ignored"
+  ],
+  "admin_path_tokens": [
+    "wp-admin",
+    "wp-login",
+    "admin",
+    "login"
+  ]
+}

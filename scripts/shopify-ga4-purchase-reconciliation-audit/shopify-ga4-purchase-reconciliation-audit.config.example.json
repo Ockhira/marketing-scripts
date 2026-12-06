@@ -1,0 +1,7 @@
+{
+  "high_priority_score": 85,
+  "medium_priority_score": 60,
+  "duplicate_event_count_threshold": 2,
+  "revenue_mismatch_tolerance": 1.0,
+  "max_pairing_day_difference": 1
+}

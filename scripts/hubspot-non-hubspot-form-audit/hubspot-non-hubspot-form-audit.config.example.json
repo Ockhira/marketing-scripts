@@ -1,0 +1,18 @@
+{
+  "input_globs": [
+    "/Users/your-team/site-export/**/*.html",
+    "/Users/your-team/form-snippets/**/*.html"
+  ],
+  "exclude_globs": [
+    "/Users/your-team/site-export/**/node_modules/**"
+  ],
+  "required_hidden_fields": [
+    "utm_source",
+    "utm_medium",
+    "utm_campaign",
+    "utm_content",
+    "utm_term"
+  ],
+  "max_files": 200,
+  "output_path": "/Users/your-team/reports/hubspot-form-audit.json"
+}

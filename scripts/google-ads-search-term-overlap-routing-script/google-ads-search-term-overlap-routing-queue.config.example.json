@@ -1,0 +1,11 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 3,
+  "minTermClicks": 10,
+  "minOwnerConversions": 2,
+  "minLeakCost": 20,
+  "cpaGapPct": 50,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

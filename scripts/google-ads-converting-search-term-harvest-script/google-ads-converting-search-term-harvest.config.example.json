@@ -1,0 +1,12 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 1,
+  "minConversions": 2,
+  "maxCpaMultiple": 1.2,
+  "referenceCpa": 0,
+  "minTermCost": 5,
+  "minVisibleCostSharePct": 60,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

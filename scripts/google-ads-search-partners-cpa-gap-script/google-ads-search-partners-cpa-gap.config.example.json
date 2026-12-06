@@ -1,0 +1,13 @@
+{
+  "windowDays": 28,
+  "endOffsetDays": 1,
+  "minSearchConversions": 30,
+  "minPartnerClicks": 100,
+  "minPartnerCostSharePct": 5,
+  "weakCpaMultiple": 1.5,
+  "strongCpaMultiple": 0.67,
+  "minStrongConversions": 10,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

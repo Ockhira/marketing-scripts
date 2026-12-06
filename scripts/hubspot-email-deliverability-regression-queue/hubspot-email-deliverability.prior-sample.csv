@@ -1,0 +1,7 @@
+Email name,Send date,Email type,Sent,Hard bounced,Soft bounced,Spam reports,Unsubscribed
+Newsletter A,2026-08-05,Newsletter,5000,20,40,1,10
+Newsletter B,2026-08-12,Newsletter,5200,21,42,1,11
+Newsletter C,2026-08-19,Newsletter,4800,19,38,1,10
+Promo A,2026-08-14,Promo,3000,12,24,1,9
+Promo B,2026-08-28,Promo,3200,13,26,1,10
+Tiny test send,2026-08-30,Newsletter,120,9,0,0,0

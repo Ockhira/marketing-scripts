@@ -1,0 +1,14 @@
+{
+  "checkDays": 2,
+  "webEndOffsetDays": 1,
+  "importedEndOffsetDays": 3,
+  "baselineWeeks": 4,
+  "minBaselineDaily": 3,
+  "dropRatio": 0.5,
+  "spikeRatio": 3,
+  "trafficDropRatio": 0.5,
+  "primaryOnly": false,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

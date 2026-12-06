@@ -1,0 +1,6 @@
+Campaign,Final URL
+Search - Clean landing page,http://127.0.0.1:8765/ok
+Search - Safe redirect,http://127.0.0.1:8765/preserve
+Search - Drops gclid,http://127.0.0.1:8765/drop
+Brand - 404 after tag,http://127.0.0.1:8765/error
+Search - Rewrites gclid,http://127.0.0.1:8765/mutate

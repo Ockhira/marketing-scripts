@@ -1,0 +1,21 @@
+{
+  "url_column_aliases": [
+    "Final URL",
+    "Landing Page",
+    "URL"
+  ],
+  "label_column_aliases": [
+    "Campaign",
+    "Ad group",
+    "Asset group",
+    "Landing page"
+  ],
+  "timeout_seconds": 8,
+  "max_redirects": 5,
+  "max_rows": 250,
+  "test_parameter_name": "gclid",
+  "test_parameter_value": "TesTER-123",
+  "user_agent": "Ockhira-gclid-readiness-audit/1.0",
+  "high_priority_score": 80,
+  "medium_priority_score": 55
+}

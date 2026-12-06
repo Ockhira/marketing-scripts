@@ -1,0 +1,24 @@
+Query,Landing Page,Clicks,Impressions,CTR,Position
+ga4 consent mode setup,https://www.example.com/guides/consent-mode,310,6200,5.0%,2.4
+consent mode v2 explained,https://www.example.com/guides/consent-mode,180,4100,4.4%,3.1
+consent mode v2 gtm,https://www.example.com/guides/consent-mode,9,1900,0.5%,9.4
+consent mode v2 gtm template,https://www.example.com/guides/consent-mode,4,820,0.5%,12.6
+consent mode v2 gtm template,https://www.example.com/blog/consent-mode-gtm,2,430,0.5%,14.2
+consent mode banner cookie,https://www.example.com/guides/consent-mode,3,640,0.5%,15.8
+utm naming convention,https://www.example.com/blog/utm-naming,260,5400,4.8%,2.9
+utm parameters examples,https://www.example.com/blog/utm-naming,120,3300,3.6%,4.2
+utm naming convention template,https://www.example.com/blog/utm-naming,11,2100,0.5%,8.8
+utm medium values list,https://www.example.com/blog/utm-naming,6,1400,0.4%,11.3
+utm tracking spreadsheet,https://www.example.com/blog/utm-naming,2,310,0.6%,17.9
+server side tagging cost,https://www.example.com/guides/sgtm,7,1650,0.4%,10.7
+server side tagging vs client side,https://www.example.com/guides/sgtm,5,980,0.5%,13.1
+sgtm cloud run setup,https://www.example.com/guides/sgtm,1,260,0.4%,19.4
+ga4 setup checklist,https://www.example.com/guides/ga4-setup,150,4800,3.1%,3.7
+ga4 setup checklist 2026,https://www.example.com/guides/ga4-setup,14,2400,0.6%,9.2
+ga4 not set landing page,https://www.example.com/guides/ga4-setup,2,95,2.1%,12.0
+examplebrand consent guide,https://www.example.com/guides/consent-mode,40,300,13.3%,9.1
+example brand pricing,https://www.example.com/pricing,25,210,11.9%,10.4
+keyword with huge impressions too deep,https://www.example.com/blog/deep,0,3000,0.0%,34.5
+best attribution model,https://www.example.com/blog/attribution,30,900,3.3%,6.5
+gclid missing fix,https://www.example.com/blog/gclid,3,520,0.6%,13.7
+gclid missing fix,https://www.example.com/blog/gclid-old,0,40,0.0%,15.2

@@ -1,0 +1,29 @@
+{
+  "columns": {
+    "message_id": ["message_id", "Message ID"],
+    "message_name": ["message_name", "Message name"],
+    "message_kind": ["message_kind", "Message kind"],
+    "channel": ["channel", "Channel"],
+    "link_name": ["link_name", "Link name"],
+    "destination_url": ["destination_url", "Destination URL"],
+    "content_origin": ["content_origin", "Content origin"],
+    "notes": ["notes", "Notes"]
+  },
+  "required_params": ["utm_source", "utm_medium", "utm_campaign"],
+  "expected_medium_by_channel": {
+    "email": "email",
+    "sms": "sms",
+    "push": "push"
+  },
+  "legacy_medium_values": {
+    "email": ["campaign", "flow"],
+    "sms": ["campaign", "flow"],
+    "push": ["campaign", "flow"]
+  },
+  "manual_review_origins": ["product_block", "data_feed"],
+  "custom_schemes_by_channel": {
+    "push": ["myapp"]
+  },
+  "high_priority_score": 80,
+  "medium_priority_score": 60
+}

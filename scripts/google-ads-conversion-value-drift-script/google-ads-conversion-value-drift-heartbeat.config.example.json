@@ -1,0 +1,17 @@
+{
+  "recentDays": 7,
+  "webEndOffsetDays": 1,
+  "importedEndOffsetDays": 3,
+  "baselineDays": 28,
+  "minRecentConversions": 10,
+  "minBaselineConversions": 20,
+  "shiftUpRatio": 1.3,
+  "shiftDownRatio": 0.75,
+  "scaleJumpRatio": 10,
+  "defaultTolerance": 0.01,
+  "defaultShareFloor": 0.8,
+  "primaryOnly": false,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

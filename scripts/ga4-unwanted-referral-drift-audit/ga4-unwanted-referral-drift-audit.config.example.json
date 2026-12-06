@@ -1,0 +1,6 @@
+{
+  "minimum_sessions": 20,
+  "spike_percent": 50,
+  "unwanted_referrals": ["checkout.example.com"],
+  "domain_registry": {"owned": ["example.com"], "checkout": ["checkout.example.com"], "authentication": ["login.example.com"], "partner": []}
+}

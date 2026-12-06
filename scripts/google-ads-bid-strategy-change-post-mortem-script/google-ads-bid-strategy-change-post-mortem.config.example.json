@@ -1,0 +1,13 @@
+{
+  "lookbackDays": 30,
+  "baselineDays": 28,
+  "learningDays": 14,
+  "minAfterDays": 7,
+  "minConversionsPerSide": 15,
+  "worseMultiple": 1.25,
+  "betterMultiple": 0.8,
+  "endOffsetDays": 1,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}
