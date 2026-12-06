@@ -113,6 +113,9 @@ scripts/hubspot-source-mismatch-audit-script/hubspot-source-mismatch-audit.confi
 scripts/hubspot-source-mismatch-audit-script/hubspot_contacts_sample.csv
 scripts/hubspot-source-mismatch-audit-script/hubspot_source_mismatch_audit.py
 scripts/hubspot-source-mismatch-audit-script/README.md
+scripts/legacy-url-redirect-map-heartbeat/legacy-url-redirect-map-heartbeat.map-sample.csv
+scripts/legacy-url-redirect-map-heartbeat/legacy_url_redirect_map_heartbeat.gs
+scripts/legacy-url-redirect-map-heartbeat/README.md
 scripts/microsoft-clarity-friction-review-queue/clarity_friction_queue.py
 scripts/microsoft-clarity-friction-review-queue/microsoft-clarity-friction-review-queue.config.example.json
 scripts/microsoft-clarity-friction-review-queue/README.md

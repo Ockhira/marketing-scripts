@@ -1,0 +1,20 @@
+old_url,expected_target,priority,note
+https://www.example.com/old-about,/about,40,synthetic
+https://www.example.com/old-pricing,https://www.example.com/pricing,120,synthetic: high-backlink page
+https://www.example.com/old-contact,/contact,15,synthetic
+https://www.example.com/old-blog/post-1,/blog/post-1,60,synthetic
+https://www.example.com/old-services,/services,30,synthetic
+https://www.example.com/loop-a,/x,5,synthetic
+https://www.example.com/old-team,/team,8,synthetic
+https://www.example.com/old-careers,/careers,10,synthetic
+http://www.example.com/old-faq,https://www.example.com/faq,12,synthetic: http to https upgrade
+https://www.example.com/old-shop,/shop/,25,synthetic: trailing slash
+https://www.example.com/old-down,/down-target,3,synthetic
+https://www.example.com/old-timeout,/t,2,synthetic
+https://www.example.com/deep,/end,1,synthetic: 11-hop chain
+https://www.example.com/old-press,https://www.example.com/old-about,4,synthetic: maps to another old URL
+https://WWW.EXAMPLE.COM/old-about,/about,0,synthetic: duplicate of row 2
+example.com/no-scheme,/x,0,synthetic: missing scheme
+https://www.example.com/old-case-study,work/case-study,20,synthetic: relative target
+https://www.example.com/old-nolocation,/n,6,synthetic: redirect with no Location
+https://www.example.com/keep,/keep,9,synthetic: URL kept

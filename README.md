@@ -54,6 +54,7 @@ Each folder's README says how to make the first run for that script.
 ## SEO and Search Console
 
 - [Audit Shopify Markets canonicals and hreflang](scripts/shopify-markets-hreflang-audit/) ([write-up](https://ockhira.com/blog/shopify-markets-hreflang-audit/))
+- [Old URLs from your last migration still need their redirects. A daily check that names the ones that broke.](scripts/legacy-url-redirect-map-heartbeat/) ([write-up](https://ockhira.com/blog/legacy-url-redirect-map-heartbeat/))
 - [Search Console indexing changes are a queue problem. Build the queue first.](scripts/search-console-indexing-delta-alert/) ([write-up](https://ockhira.com/blog/search-console-indexing-delta-alert/))
 - [Sitemap URLs that redirect, 404 or say noindex. A daily check that finds them before Search Console does.](scripts/sitemap-url-indexability-heartbeat/) ([write-up](https://ockhira.com/blog/sitemap-url-indexability-heartbeat/))
 - [Two of your own pages are splitting the same query. Find them before you merge.](scripts/search-console-cannibalization-script/) ([write-up](https://ockhira.com/blog/search-console-cannibalization-script/))
