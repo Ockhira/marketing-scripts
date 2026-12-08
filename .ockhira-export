@@ -72,6 +72,9 @@ scripts/google-ads-offline-conversion-upload-errors/google-ads-offline-conversio
 scripts/google-ads-offline-conversion-upload-errors/google-ads-offline-conversion-upload-sample.csv
 scripts/google-ads-offline-conversion-upload-errors/google_ads_offline_conversion_preflight.gs
 scripts/google-ads-offline-conversion-upload-errors/README.md
+scripts/google-ads-placement-exclusion-review-script/google-ads-placement-exclusion-review-queue.config.example.json
+scripts/google-ads-placement-exclusion-review-script/google_ads_placement_exclusion_review_queue.gs
+scripts/google-ads-placement-exclusion-review-script/README.md
 scripts/google-ads-rsa-low-asset-replacement-script/google-ads-rsa-low-asset-replacement-queue.config.example.json
 scripts/google-ads-rsa-low-asset-replacement-script/google_ads_rsa_low_asset_replacement_queue.gs
 scripts/google-ads-rsa-low-asset-replacement-script/README.md

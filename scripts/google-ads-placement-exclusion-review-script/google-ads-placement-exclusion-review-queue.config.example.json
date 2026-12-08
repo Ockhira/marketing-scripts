@@ -1,0 +1,13 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 3,
+  "channelTypes": ["DISPLAY", "VIDEO", "DEMAND_GEN"],
+  "minPlacementCost": 20,
+  "minCampaignConversions": 5,
+  "noConversionCpaMultiple": 1.5,
+  "highCpaMultiple": 2,
+  "awarenessBidding": ["TARGET_CPM", "MANUAL_CPM", "MANUAL_CPV", "TARGET_CPV"],
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}
