@@ -72,6 +72,7 @@ Each folder's README says how to make the first run for that script.
 - [Is this contact in your CRM twice? A near-duplicate queue for contact exports.](scripts/crm-near-duplicate-contact-queue/) ([write-up](https://ockhira.com/blog/crm-near-duplicate-contact-queue/))
 - [Lead response time starts at assignment, so routing delays never show. This queue starts the clock at create date.](scripts/crm-speed-to-lead-breach-queue/) ([write-up](https://ockhira.com/blog/crm-speed-to-lead-breach-queue/))
 - [Which HubSpot sends need a deliverability review? A regression queue that waits for the data.](scripts/hubspot-email-deliverability-regression-queue/) ([write-up](https://ockhira.com/blog/hubspot-email-deliverability-regression-queue/))
+- [Your pipeline counts deals whose close date has already passed. A weekly sheet lists them by the amount at stake.](scripts/crm-stale-deal-pipeline-hygiene-queue/) ([write-up](https://ockhira.com/blog/crm-stale-deal-pipeline-hygiene-queue/))
 
 ## Conversion rate optimization
 

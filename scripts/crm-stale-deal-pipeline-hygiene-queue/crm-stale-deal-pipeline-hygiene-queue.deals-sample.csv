@@ -1,0 +1,19 @@
+Record ID,Deal Name,Pipeline,Deal Stage,Amount,Close Date,Deal owner,Create Date,Last Activity Date,Next Activity Date,Date entered current stage
+D-101,Sample deal 101,Sales Pipeline,Qualified to buy,12000,2027-01-30,Owner A,2026-11-20,2026-12-09,2026-12-15,2026-12-01
+D-102,Sample deal 102,Sales Pipeline,Presentation scheduled,18000,2026-09-30,Owner A,2026-08-10,2026-10-02,,2026-09-01
+D-103,Sample deal 103,Sales Pipeline,Contract sent,40000,2026-11-30,Owner B,2026-09-15,2026-12-10,2026-12-16,2026-12-02
+D-104,Sample deal 104,Sales Pipeline,Decision maker bought-in,9000,2026-08-31,Owner A,2026-06-01,2026-12-08,,2026-11-20
+D-105,Sample deal 105,Sales Pipeline,Appointment scheduled,6000,2027-02-15,Owner B,2026-11-05,2026-12-01,2026-12-18,2026-11-10
+D-106,Sample deal 106,Sales Pipeline,Qualified to buy,15000,2027-01-15,Owner A,2026-10-20,2026-11-05,,2026-12-01
+D-107,Sample deal 107,Sales Pipeline,Qualified to buy,4000,2027-03-01,Owner B,2026-10-28,2026-11-10,2026-11-20,2026-12-05
+D-108,Sample deal 108,Sales Pipeline,Appointment scheduled,,,Owner A,2026-12-07,2026-12-10,2026-12-14,2026-12-08
+D-109,Sample deal 109,Sales Pipeline,Closed won,25000,2026-11-28,Owner B,2026-09-01,2026-11-28,,2026-11-28
+D-110,Sample deal 110,Sales Pipeline,Closed lost,8000,2026-10-15,Owner A,2026-08-01,2026-10-15,,2026-10-15
+D-111,Sample deal 111,Sales Pipeline,Contract sent,22000,2026-12-12,Owner B,2026-10-01,2026-12-11,2026-12-12,2026-12-04
+D-112,Sample deal 112,Renewals,Negotiation,30000,2027-01-31,Owner C,2026-09-20,2026-12-07,2026-12-17,2026-10-20
+D-113,Sample deal 113,Sales Pipeline,Qualified to buy,7500,11/15/2026,Owner C,10/01/2026,12/02/2026,,2026-11-25
+D-114,Sample deal 114,Sales Pipeline,Qualified to buy,3000,next quarter,Owner C,2026-11-01,2026-12-01,,2026-11-15
+D-115,Sample deal 115,Sales Pipeline,Presentation scheduled,"$5,250.00",2026-10-01,,2026-08-20,,,
+D-103,Sample deal 103 (repeat),Sales Pipeline,Contract sent,40000,2026-11-30,Owner B,2026-09-15,2026-12-10,2026-12-16,2026-12-02
+D-116,Sample deal 116,Sales Pipeline,Qualified to buy,lots,2027-01-10,Owner B,2026-11-01,2026-12-05,2026-12-20,2026-12-01
+D-117,Sample deal 117,Sales Pipeline,,2000,2027-01-10,Owner C,2026-11-01,2026-12-05,2026-12-20,2026-12-01

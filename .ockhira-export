@@ -10,6 +10,9 @@ scripts/crm-near-duplicate-contact-queue/README.md
 scripts/crm-speed-to-lead-breach-queue/crm-speed-to-lead-breach-queue.contacts-sample.csv
 scripts/crm-speed-to-lead-breach-queue/crm_speed_to_lead_breach_queue.gs
 scripts/crm-speed-to-lead-breach-queue/README.md
+scripts/crm-stale-deal-pipeline-hygiene-queue/crm-stale-deal-pipeline-hygiene-queue.deals-sample.csv
+scripts/crm-stale-deal-pipeline-hygiene-queue/crm_stale_deal_pipeline_hygiene_queue.gs
+scripts/crm-stale-deal-pipeline-hygiene-queue/README.md
 scripts/ga4-google-ads-conversion-import-audit/ga4-google-ads-conversion-import-audit.config.example.json
 scripts/ga4-google-ads-conversion-import-audit/ga4_google_ads_conversion_import_audit.py
 scripts/ga4-google-ads-conversion-import-audit/README.md
