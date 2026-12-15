@@ -1,0 +1,11 @@
+{
+  "periodDays": 7,
+  "endOffsetDays": 3,
+  "channelTypes": [],
+  "minAccountConversions": 30,
+  "minCampaignConversions": 5,
+  "noiseZ": 2,
+  "maxCampaignsToLog": 15,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

@@ -50,6 +50,9 @@ scripts/google-ads-conversion-value-drift-script/README.md
 scripts/google-ads-converting-search-term-harvest-script/google-ads-converting-search-term-harvest.config.example.json
 scripts/google-ads-converting-search-term-harvest-script/google_ads_converting_search_term_harvest_queue.gs
 scripts/google-ads-converting-search-term-harvest-script/README.md
+scripts/google-ads-cpa-change-decomposition-script/google-ads-cpa-change-decomposition-brief.config.example.json
+scripts/google-ads-cpa-change-decomposition-script/google_ads_cpa_change_decomposition_brief.gs
+scripts/google-ads-cpa-change-decomposition-script/README.md
 scripts/google-ads-customer-match-readiness-audit/google-ads-customer-match-readiness-audit.config.example.json
 scripts/google-ads-customer-match-readiness-audit/google_ads_customer_match_readiness_audit.py
 scripts/google-ads-customer-match-readiness-audit/README.md
