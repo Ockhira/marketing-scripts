@@ -1,0 +1,14 @@
+{
+  "lookbackDays": 30,
+  "endOffsetDays": 3,
+  "channelTypes": ["SHOPPING", "PERFORMANCE_MAX"],
+  "preferredCampaigns": [],
+  "metric": "auto",
+  "minRouteClicks": 20,
+  "minOwnerConversions": 3,
+  "leakGapPct": 30,
+  "minAccountConversions": 10,
+  "maxRowsToLog": 100,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

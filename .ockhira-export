@@ -93,6 +93,9 @@ scripts/google-ads-search-term-overlap-routing-script/README.md
 scripts/google-ads-shopping-ineligible-product-spend-script/google-ads-shopping-ineligible-product-spend.config.example.json
 scripts/google-ads-shopping-ineligible-product-spend-script/google_ads_shopping_ineligible_product_spend_queue.gs
 scripts/google-ads-shopping-ineligible-product-spend-script/README.md
+scripts/google-ads-shopping-product-campaign-overlap-script/google-ads-shopping-product-campaign-overlap-queue.config.example.json
+scripts/google-ads-shopping-product-campaign-overlap-script/google_ads_shopping_product_campaign_overlap_queue.gs
+scripts/google-ads-shopping-product-campaign-overlap-script/README.md
 scripts/google-ads-shopping-product-performance-tier-script/google-ads-shopping-product-performance-tier-queue.config.example.json
 scripts/google-ads-shopping-product-performance-tier-script/google_ads_shopping_product_performance_tier_queue.gs
 scripts/google-ads-shopping-product-performance-tier-script/README.md
