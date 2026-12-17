@@ -1,6 +1,6 @@
-# Every CPA change splits into cost per click, conversion rate and campaign mix. A weekly Google Ads script states the split.
+# Your Google Ads CPA can rise when no campaign gets worse. Split the change before you touch a bid.
 
-When account CPA moves, someone asks why, and the answer usually takes an hour of period comparisons. Cost per conversion is cost per click divided by conversion rate, so the change splits exactly into three parts. This read-only Google Ads Script states that split every week, ranks the campaigns behind it, and says when the move is too small to call at your volume.
+Your CPA went up last week, and you need a reason before anyone moves a budget. There are only three places the change can come from: you paid more per click, fewer clicks converted, or clicks moved toward campaigns that convert worse. The third is a budget decision, and no bid change will fix it. This weekly script tells you how much each part carried, and which campaigns did it.
 
 The full write-up, with the reasoning and a worked example, is on the Ockhira blog: [https://ockhira.com/blog/google-ads-cpa-change-decomposition-script/](https://ockhira.com/blog/google-ads-cpa-change-decomposition-script/)
 
