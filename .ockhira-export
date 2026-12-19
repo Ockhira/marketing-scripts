@@ -44,6 +44,9 @@ scripts/google-ads-conversion-action-counting-audit-script/README.md
 scripts/google-ads-conversion-action-silent-drop-script/google-ads-conversion-action-silent-drop-heartbeat.config.example.json
 scripts/google-ads-conversion-action-silent-drop-script/google_ads_conversion_action_silent_drop_heartbeat.gs
 scripts/google-ads-conversion-action-silent-drop-script/README.md
+scripts/google-ads-conversion-goal-change-watch-script/google-ads-conversion-goal-config-change-watch.config.example.json
+scripts/google-ads-conversion-goal-change-watch-script/google_ads_conversion_goal_config_change_watch.gs
+scripts/google-ads-conversion-goal-change-watch-script/README.md
 scripts/google-ads-conversion-value-drift-script/google-ads-conversion-value-drift-heartbeat.config.example.json
 scripts/google-ads-conversion-value-drift-script/google_ads_conversion_value_drift_heartbeat.gs
 scripts/google-ads-conversion-value-drift-script/README.md
