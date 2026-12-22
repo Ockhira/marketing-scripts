@@ -137,6 +137,9 @@ scripts/microsoft-clarity-friction-review-queue/README.md
 scripts/performance-max-channel-spend-drift-script/google_ads_performance_max_channel_spend_drift.gs
 scripts/performance-max-channel-spend-drift-script/performance-max-channel-spend-drift.config.example.json
 scripts/performance-max-channel-spend-drift-script/README.md
+scripts/performance-max-exact-match-overlap-script/google_ads_performance_max_exact_match_overlap_queue.gs
+scripts/performance-max-exact-match-overlap-script/performance-max-exact-match-overlap-queue.config.example.json
+scripts/performance-max-exact-match-overlap-script/README.md
 scripts/search-console-cannibalization-script/gsc-query-conflict.config.example.json
 scripts/search-console-cannibalization-script/gsc_query_conflict_review.py
 scripts/search-console-cannibalization-script/gsc_query_page_sample.csv
