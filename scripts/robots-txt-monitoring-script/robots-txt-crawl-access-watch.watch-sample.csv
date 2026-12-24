@@ -1,0 +1,10 @@
+url,expected,note
+https://www.example.com/,allow,home page
+https://www.example.com/pricing,allow,
+https://www.example.com/blog/first-post,allow,one per template
+https://shop.example.com/collections/lamps,allow,
+https://shop.example.com/products/desk-lamp,allow,
+https://shop.example.com/cart,block,
+https://shop.example.com/search?q=lamp,block,
+https://shop.example.com/collections/lamps?sort=price,block,sorted duplicates
+https://help.example.com/returns,allow,
