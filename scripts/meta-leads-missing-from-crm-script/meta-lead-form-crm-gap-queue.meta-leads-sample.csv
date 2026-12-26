@@ -1,0 +1,33 @@
+id,created_time,campaign_name,form_id,form_name,is_organic,platform,email,full_name,phone_number
+l:900001,2026-12-01T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead01@example.com,Lead 01,p:+12025550101
+l:900002,2026-12-03T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead02@example.com,Lead 02,p:+12025550102
+l:900003,2026-12-05T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead03@example.com,Lead 03,p:+12025550103
+l:900004,2026-12-08T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead04@example.com,Lead 04,p:+12025550104
+l:900005,2026-12-10T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead05@example.com,Lead 05,p:+12025550105
+l:900006,2026-12-12T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead06@example.com,Lead 06,p:+12025550106
+l:900007,2026-12-11T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead07@example.com,Lead 07,p:+12025550107
+l:900008,2026-12-13T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead08@example.com,Lead 08,p:+12025550108
+l:900009,2026-12-15T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead09@example.com,Lead 09,p:+12025550109
+l:900010,2026-12-17T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead10@example.com,Lead 10,p:+12025550110
+l:900011,2026-12-19T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead11@example.com,Lead 11,p:+12025550111
+l:900012,2026-12-22T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead12@example.com,Lead 12,p:+12025550112
+l:900013,2026-12-23T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead12@example.com,Lead 13,p:+12025550112
+l:900014,2026-12-16T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead14@example.com,Lead 14,p:+12025550114
+l:900015,2026-12-25T09:30:00-05:00,Leads | Prospecting,f:701,Demo request,false,fb,lead15@example.com,Lead 15,p:+12025550115
+l:900016,2026-12-04T09:30:00-05:00,Leads | Price list,f:702,Price list,false,ig,lead16@example.com,Lead 16,p:+12025550116
+l:900017,2026-12-09T09:30:00-05:00,Leads | Price list,f:702,Price list,true,ig,lead17@example.com,Lead 17,p:+12025550117
+l:900018,2026-12-14T09:30:00-05:00,Leads | Price list,f:702,Price list,false,ig,lead18@example.com,Lead 18,p:+12025550118
+l:900019,2026-12-20T09:30:00-05:00,Leads | Price list,f:702,Price list,false,ig,lead19@example.com,Lead 19,p:+12025550119
+l:900019,2026-12-20T09:30:00-05:00,Leads | Price list,f:702,Price list,false,ig,lead19@example.com,Lead 19,p:+12025550119
+l:999999,2026-12-02T09:30:00-05:00,,f:702,Price list,false,fb,test@fb.com,<test lead: dummy data for full_name>,<test lead: dummy data for phone_number>
+id,created_time,campaign_name,form_id,form_name,is_organic,platform,company_size,full_name,phone_number,email
+l:900020,2026-12-02T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 20,p:+12025550120,lead20@example.com
+l:900021,2026-12-06T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 21,p:+12025550121,lead21@example.com
+l:900022,2026-12-07T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 22,p:+12025550122,lead22@example.com
+l:900023,2026-12-18T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 23,p:+12025550123,lead23@example.com
+l:900024,2026-12-21T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 24,p:+12025550124,lead24@example.com
+l:900025,2026-12-23T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 25,p:+12025550125,lead25@example.com
+l:900026,2026-12-10T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 26,p:+12025550126,
+l:900027,2026-12-19T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,"=HYPERLINK(""https://example.com"")",p:+12025550127,
+l:900028,2026-12-20T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 28,p:+12025550128,lead28@example.com
+l:900029,2026-12-12T09:30:00-05:00,Leads | Webinar,f:703,Webinar sign-up,false,fb,1 to 10,Lead 29,,
