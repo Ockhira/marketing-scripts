@@ -26,6 +26,9 @@ scripts/ga4-unassigned-traffic-audit-script/README.md
 scripts/ga4-unwanted-referral-drift-audit/ga4-unwanted-referral-drift-audit.config.example.json
 scripts/ga4-unwanted-referral-drift-audit/ga4_unwanted_referral_drift_audit.py
 scripts/ga4-unwanted-referral-drift-audit/README.md
+scripts/google-ads-ai-max-ad-group-cpa-script/google-ads-ai-max-ad-group-cpa-gap-review.config.example.json
+scripts/google-ads-ai-max-ad-group-cpa-script/google_ads_ai_max_ad_group_cpa_gap_review.gs
+scripts/google-ads-ai-max-ad-group-cpa-script/README.md
 scripts/google-ads-ai-max-control-audit/google-ads-ai-max-control-audit.config.example.json
 scripts/google-ads-ai-max-control-audit/google_ads_ai_max_control_audit.gs
 scripts/google-ads-ai-max-control-audit/google_ads_ai_max_control_audit.py

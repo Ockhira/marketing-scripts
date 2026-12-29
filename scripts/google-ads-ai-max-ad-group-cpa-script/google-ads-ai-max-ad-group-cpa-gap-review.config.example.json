@@ -1,0 +1,11 @@
+{
+  "windowDays": 30,
+  "endOffsetDays": 3,
+  "minBaselineConversions": 10,
+  "minExpectedConversions": 5,
+  "cpaGapPct": 25,
+  "heldSharePct": 50,
+  "maxRowsToLog": 50,
+  "emailAddress": "",
+  "sheetUrl": ""
+}

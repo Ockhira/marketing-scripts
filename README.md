@@ -17,6 +17,7 @@ Each folder's README says how to make the first run for that script.
 
 ## Paid search and Google Ads
 
+- [AI Max can pay off in one ad group and leak money in the next. Judge it on the campaign average and you will miss both.](scripts/google-ads-ai-max-ad-group-cpa-script/) ([write-up](https://ockhira.com/blog/google-ads-ai-max-ad-group-cpa-script/))
 - [Audit Google Ads AI Max URL control before changing campaign settings](scripts/google-ads-ai-max-control-audit/) ([write-up](https://ockhira.com/blog/google-ads-ai-max-control-audit/))
 - [Brand searches can hide inside your non-brand campaigns. A monthly script shows how much.](scripts/google-ads-brand-term-leakage-script/) ([write-up](https://ockhira.com/blog/google-ads-brand-term-leakage-script/))
 - [Budget-limited Target CPA campaigns now bid toward the target you set. A weekly script lists the ones set too loose.](scripts/google-ads-loose-target-budget-limited-script/) ([write-up](https://ockhira.com/blog/google-ads-loose-target-budget-limited-script/))
