@@ -1,0 +1,12 @@
+{
+  "lookbackDays": 30,
+  "endOffsetDays": 3,
+  "targetRoas": 0,
+  "strongPct": 20,
+  "minConversions": 5,
+  "maxClickShare": 0.5,
+  "budgetLostPct": 10,
+  "maxRowsToLog": 50,
+  "emailAddress": "",
+  "sheetUrl": ""
+}
