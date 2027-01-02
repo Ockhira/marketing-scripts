@@ -55,6 +55,7 @@ Each folder's README says how to make the first run for that script.
 - [Audit Google Ads landing pages for dropped gclid](scripts/google-ads-gclid-readiness-audit/) ([write-up](https://ockhira.com/blog/google-ads-gclid-readiness-audit/))
 - [Audit Google tag coverage gaps before changing site code](scripts/google-tag-coverage-gap-audit/) ([write-up](https://ockhira.com/blog/google-tag-coverage-gap-audit/))
 - [Audit Shopify and GA4 purchase records before tracking changes](scripts/shopify-ga4-purchase-reconciliation-audit/) ([write-up](https://ockhira.com/blog/shopify-ga4-purchase-reconciliation-audit/))
+- [GA4 can rank your best campaign third because its links were tagged three ways. Merge the spellings before you move its budget.](scripts/ga4-utm-naming-audit-script/) ([write-up](https://ockhira.com/blog/ga4-utm-naming-audit-script/))
 - [Has a GA4 key event gone quiet? A daily heartbeat for the events you bid on.](scripts/ga4-key-event-silent-drop-heartbeat/) ([write-up](https://ockhira.com/blog/ga4-key-event-silent-drop-heartbeat/))
 - [How to audit GA4 Unassigned and (not set) traffic with a local script](scripts/ga4-unassigned-traffic-audit-script/) ([write-up](https://ockhira.com/blog/ga4-unassigned-traffic-audit-script/))
 - [How to audit HubSpot source mismatches from a contact export](scripts/hubspot-source-mismatch-audit-script/) ([write-up](https://ockhira.com/blog/hubspot-source-mismatch-audit-script/))

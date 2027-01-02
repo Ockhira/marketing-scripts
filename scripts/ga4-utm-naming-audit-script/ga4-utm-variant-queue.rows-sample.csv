@@ -1,0 +1,15 @@
+Session source,Session medium,Session campaign,Sessions,Key events,Recent sessions
+linkedin,paid_social,leaders_webinar,820,25,190
+facebook,paid_social,gift_guide,610,24,150
+newsletter,email,brand_refresh,540,11,120
+newsletter,Email,Gift_Guide,290,12,85
+instagram,paid-social,gift-guide,180,7,0
+LinkedIn,paid_social,leaders_webinar,140,4,35
+fb,paid_social,gift_guide,130,5,40
+partnerhub,referral,partner_launch,260,8,60
+partnerhub,referral,parnter_launch,24,1,6
+Facebook,paid_social,{{campaign.name}},85,2,40
+facebook,paid_social,retarget_2026-11,150,3,0
+facebook,paid_social,retarget_2026-12,140,3,55
+(direct),(none),(not set),1900,30,450
+google,organic,(organic),2400,41,600
